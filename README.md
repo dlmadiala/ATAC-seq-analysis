@@ -31,5 +31,4 @@ Les jeux de données nécessaires doivent être disponibles localement avant de 
 Les jeux de données originaux ne sont pas inclus dans ce dépôt. Veuillez vous référer aux sources de données du projet GENE-SWitCH ainsi qu'aux autorisations de partage de données en vigueur.
 
 ## Auteur
-
-Projet GENE-SWitCH – Rapport de recherche de master.
+Didja Léon MADIALA
